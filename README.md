@@ -1,22 +1,17 @@
-## Hi, I'm Sarthak Nimbalkar
+## Sarthak Nimbalkar
 
-Founder and engineer. I run [Vervelio](https://www.vervelio.com/), where we turn ideas into AI products and put them in front of customers.
+On a normal day at [Vervelio](https://www.vervelio.com/), I might ship a release in the morning, sit with a customer who isn't convinced yet in the afternoon, and spend the evening working out why the people who need what we've built still haven't heard of it.
 
-My work sits where large language models meet real businesses: AI agents that take tasks off people's plates, automation that replaces manual workflows, and the product around it that customers actually pay for. I take each product from first sketch to launch myself.
+That's the job when the company is yours. Nothing belongs to another department, because there isn't one.
 
-### Right now
+It's also why people bring me their ideas. I know that building the product is usually the easy part. The harder part is getting it in front of the right people, getting them to pay, and earning the second order. I've had to do every one of those myself, so I build with the whole path in mind, not only the launch.
 
-- Building and launching AI products at Vervelio
-- Writing about building companies and software at [sarthaknimbalkar.in](https://sarthaknimbalkar.in/)
+Most of what we make is AI for businesses: agents, automation, and products that do real work for the people using them.
 
-### Let's talk if you are
+I write about what running a company has taught me at [sarthaknimbalkar.in](https://sarthaknimbalkar.in/).
 
-- A founder looking for a technical partner to build an AI product with
-- A team that needs an AI agent or automation shipped, not just prototyped
-- Working on something ambitious in applied AI
-
-**Get in touch:** [LinkedIn](https://www.linkedin.com/in/sarthak-nimbalkar/) · [Website](https://sarthaknimbalkar.in/) · [Vervelio](https://www.vervelio.com/)
+If you're building something and want someone who knows every part of the road, talk to me on [LinkedIn](https://www.linkedin.com/in/sarthak-nimbalkar/).
 
 ---
 
-<sub>Sarthak Nimbalkar · Founder, Vervelio · AI agents, LLM products and business automation · Remote</sub>
+<sub>Sarthak Nimbalkar · Founder, Vervelio · AI agents, LLM products, sales and distribution · Remote</sub>
