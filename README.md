@@ -1,15 +1,22 @@
-## Hi, I’m Sarthak Nimbalkar
+## Hi, I'm Sarthak Nimbalkar
 
-I founded [Vervelio](https://www.vervelio.com/). I’m also the engineer who sketches out each product, writes the code, and puts it in front of customers.
+Founder and engineer. I run [Vervelio](https://www.vervelio.com/), where we turn ideas into AI products and put them in front of customers.
 
-I work with language models, mostly on agents that take over tasks people still do by hand. Getting an agent to do the task is one part of the job. I build the software around it too, so it fits into the way a team works and saves them enough effort to be worth paying for.
+My work sits where large language models meet real businesses: AI agents that take tasks off people's plates, automation that replaces manual workflows, and the product around it that customers actually pay for. I take each product from first sketch to launch myself.
 
-I write about building software and running the company behind it at [sarthaknimbalkar.in](https://sarthaknimbalkar.in/).
+### Right now
 
-### Get in touch
+- Building and launching AI products at Vervelio
+- Writing about building companies and software at [sarthaknimbalkar.in](https://sarthaknimbalkar.in/)
 
-If you’re a founder looking for a technical partner, I’d like to hear what you want to build and who it’s for. If your team needs an agent or an automation in production, a good place to start is with the person doing that work today. What would change for them if it worked?
+### Let's talk if you are
 
-I’m also interested in hearing from people working through hard problems in applied AI. You can reach me on [LinkedIn](https://www.linkedin.com/in/sarthak-nimbalkar/).
+- A founder looking for a technical partner to build an AI product with
+- A team that needs an AI agent or automation shipped, not just prototyped
+- Working on something ambitious in applied AI
 
-<sub>Sarthak Nimbalkar · Founder, Vervelio · Remote</sub>
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/sarthak-nimbalkar/) · [Website](https://sarthaknimbalkar.in/) · [Vervelio](https://www.vervelio.com/)
+
+---
+
+<sub>Sarthak Nimbalkar · Founder, Vervelio · AI agents, LLM products and business automation · Remote</sub>
